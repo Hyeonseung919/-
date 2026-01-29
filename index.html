@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>서대구중학교 랭크제!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <h2>메뉴</h2>
+  <button onclick="openStudent()">학생용</button>
+  <button onclick="openTeacher()">교사용</button>
+</div>
+
+<!-- 메인 -->
+<div class="main page" id="main">
+  <h1>서대구중학교 랭크제!</h1>
+  <img src="school.jpg" class="school-img" alt="학교 사진">
+</div>
+
+<!-- 학생용 -->
+<div class="main page hidden" id="student">
+  <h2>📊 학년·반 랭킹</h2>
+  <div id="top5" class="top5"></div>
+  <div id="others" class="others"></div>
+  <button onclick="goMain()">← 메인</button>
+</div>
+
+<!-- 교사용 -->
+<div class="main page hidden" id="teacher">
+  <h2>🔒 교사용 포인트 관리</h2>
+  <select id="classSelect"></select>
+  <div class="point-btns">
+    <button onclick="changePoint(1)">+1P</button>
+    <button onclick="changePoint(5)">+5P</button>
+    <button onclick="changePoint(-1)">-1P</button>
+    <button onclick="changePoint(-5)">-5P</button>
+  </div>
+  <button onclick="goMain()">← 메인</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
